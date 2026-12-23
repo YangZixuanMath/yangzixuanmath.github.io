@@ -442,6 +442,96 @@ html[lang=zh-CN] .eventPrimary .meetingName{font:600 1.14rem/1.55 var(--serif);l
  html[lang=en] #talkTabs button{font-size:.895rem;gap:.26rem}
 }
 
+/* Academic background, projects and teaching */
+#background .history{margin-bottom:0}
+#publications,#talks{border-top:0}
+.academicBand{background:#f0eee8;border-top:1px solid var(--line);padding-block:3.45rem 3.65rem}
+#projects{border-bottom:1px solid var(--line)}
+.academicBand h2{display:flex;align-items:center;gap:1.9rem}
+.academicBand h2::after{content:'';flex:1;height:1px;background:#d2d2ce}
+.grantList{margin-top:1.1rem}
+.grantEntry{display:grid;grid-template-columns:minmax(190px,.88fr) minmax(0,3fr) minmax(155px,.69fr);padding:1.72rem 0;column-gap:clamp(1.3rem,3vw,3.1rem);align-items:start}
+.grantEntry+.grantEntry,.courseList tbody tr{border-top:1px solid #d6d4cc}
+.grantEntry:last-child{padding-bottom:0}
+.grantRole,.grantCode,.grantInfo p,.courseList td{font-size:.97rem;line-height:1.6;color:var(--sub)}
+.grantRole strong{display:block;color:var(--accent);font-weight:600;line-height:1.48;font-size:1.02rem}
+.grantRole>div{font-size:.92rem;margin-top:.28rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.grantInfo h3,.courseList tbody th{font:400 clamp(1.18rem,1.58vw,1.39rem)/1.37 var(--serif);letter-spacing:-.018em;text-wrap:pretty}
+html[lang=zh-CN] .grantInfo h3,html[lang=zh-CN] .courseList tbody th{font-size:1.13rem;font-weight:600;line-height:1.52;letter-spacing:.01em}
+.grantInfo p{margin-top:.42rem;text-wrap:pretty}
+.grantDot{color:var(--accent);margin:0 .12em}
+.grantCode{display:flex;flex-direction:column;align-items:flex-start;gap:.12rem;font-variant-numeric:tabular-nums}
+.grantCode span:first-child,.courseList thead th{color:#596575;font-size:.91rem;font-weight:500}
+.grantCode span:last-child{color:var(--ink);letter-spacing:.026em}
+.courseList{border-collapse:collapse;width:100%;table-layout:fixed;text-align:left;margin-top:1.65rem}
+.courseList th,.courseList td{padding:1.32rem 1.5rem 1.32rem 0;vertical-align:middle}
+.courseList thead th{padding-block:.2rem .91rem;letter-spacing:.018em}
+.courseList tr>:last-child{padding-right:0}
+.courseList thead th:first-child{width:19%}
+.courseList thead th:nth-child(2){width:32%}
+.courseList thead th:nth-child(3){width:22%}
+html[lang=zh-CN] .courseList thead th:first-child{width:31%}
+html[lang=zh-CN] .courseList thead th:nth-child(2){width:25%}
+.courseList td.semester{font-weight:500;color:var(--accent);font-variant-numeric:tabular-nums}
+.courseList tbody tr:last-child>*{padding-bottom:0}
+@media(min-width:1031px){
+ #links{gap:clamp(1rem,calc(4.5vw - 30px),2.25rem)}
+ .top{gap:clamp(1.18rem,2vw,2.15rem)}
+ #lang{padding-left:clamp(1rem,1.6vw,1.7rem)}
+}
+@media(min-width:1031px) and (max-width:1199px){
+ #links a,#lang{font-size:.9rem}#links{gap:.96rem}
+ .brand{font-size:1.23rem;gap:.54rem}.brand svg{width:34px;height:34px}
+ .top{gap:1.12rem}#lang{padding-left:1rem}
+}
+@media(max-width:1030px){
+ #links{max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain}
+ .grantEntry{grid-template-columns:minmax(165px,.9fr) minmax(0,2.4fr);gap:.5rem 2rem}
+ .grantInfo{grid-row:1 / span 2;grid-column:2}
+ .grantCode{grid-column:1;gap:0}
+ .grantCode span:last-child{font-size:.9rem}
+ .courseList td,.courseList tbody th{padding-right:.8rem}
+}
+@media(min-width:761px) and (max-width:1030px){
+ #menu{display:flex;color:#fcfbf7;font-size:1.18rem}
+ #lang{padding:0;border:0}.top{gap:1.6rem}
+ #links{position:absolute;top:100%;left:0;right:0;display:none;align-items:stretch;background:var(--navy);border-top:1px solid #334158;padding:.8rem 6% 1rem;box-shadow:0 14px 24px #08182c18;gap:.12rem 2.4rem}
+ #links.open{display:grid;grid-template-columns:1fr 1fr}
+ #links a{font-size:1rem;padding-block:.68rem}
+ #links a[aria-current]::after{display:none}
+}
+@media(max-width:760px){
+ .academicBand{padding-block:2.45rem 2.75rem}
+ .academicBand h2{gap:1rem;font-size:clamp(1.72rem,6vw,2.16rem)}
+ .grantList,.courseList{margin-top:.65rem}
+ .grantEntry{display:flex;flex-direction:column;gap:.65rem;padding-block:1.45rem}
+ .grantRole{display:flex;gap:.23rem 1rem;flex-wrap:wrap;align-items:baseline}
+ .grantRole strong{font-size:.96rem}.grantRole>div{margin:0;font-size:.89rem}
+ .grantCode{flex-direction:row;align-items:baseline;gap:.55rem}
+ .grantInfo p{font-size:.94rem;margin-top:.35rem;line-height:1.55}
+ .courseList,.courseList tbody{display:block}
+ .courseList thead{width:1px;height:1px;position:absolute;overflow:hidden;clip-path:inset(100%)}
+ .courseList tbody tr{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .75rem;padding:1.3rem 0}
+ .courseList tbody tr:first-child{border-top:0}
+ .courseList tbody tr:last-child{padding-bottom:0}
+ .courseList tbody th,.courseList tbody td{padding:0}
+ .courseList td.semester,.courseList td.schoolName{width:100%}
+ .courseList td.semester{font-size:.94rem}
+ .courseList td.cohort{font-size:.95rem}
+ .courseList td.schoolName{font-size:.95rem;color:var(--muted)}
+}
+@media(max-width:470px){
+ html[lang=en] #projects h2::after{display:none}
+ html[lang=en] #projects h2{font-size:clamp(1.49rem,6.6vw,1.88rem)}
+}
+@media print{
+ .academicBand{padding:1.15rem 0;background:transparent}
+ .academicBand h2{break-after:avoid;font-size:18pt}
+ .grantEntry,.courseList tr{break-inside:avoid}
+ .grantEntry{padding:1rem 0}
+ .courseList td,.courseList tbody th{padding-block:.6rem}
+}
+
 </style>
 </head>
 <body>
@@ -470,9 +560,11 @@ html[lang=zh-CN] .eventPrimary .meetingName{font:600 1.14rem/1.55 var(--serif);l
     <nav id="links" aria-label="Navigation">
       <a href="#about" aria-current="location" data-zh="个人简介">About</a>
       <a href="#research" data-zh="研究方向">Research</a>
-      <a href="#publications" data-zh="论文成果">Publications</a>
-      <a href="#talks" data-zh="报告与会议">Talks</a>
       <a href="#background" data-zh="学术经历">Background</a>
+      <a href="#publications" data-zh="论文成果">Publications</a>
+      <a href="#projects" data-zh="科研项目">Projects</a>
+      <a href="#talks" data-zh="报告与会议">Talks</a>
+      <a href="#teaching" data-zh="授课信息">Teaching</a>
       <a href="#contact" data-zh="联系">Contact</a>
     </nav>
     <button id="lang" class="plain" type="button"><svg class="icon"><use href="#globe"/></svg><span data-zh="English">中文</span></button>
@@ -536,6 +628,33 @@ html[lang=zh-CN] .eventPrimary .meetingName{font:600 1.14rem/1.55 var(--serif);l
     <div id="topicContent"></div>
   </dialog>
 
+  <section id="background">
+    <div class="wrap background">
+      <h2 data-zh="学术经历">Academic background</h2>
+      <div class="history">
+        <div>
+          <h3 data-zh="工作经历">Appointments</h3>
+          <div class="item"><time data-zh="2026 年 6 月至今">Jun 2026 – Present</time>
+          <h4 data-zh="西北大学">Northwest University</h4><p data-zh="数学学院，讲师">Lecturer, School of Mathematics</p></div>
+          <div class="item"><time data-zh="2025 年 4 月至 2026 年 3 月">Apr 2025 – Mar 2026</time>
+          <h4 data-zh="匈牙利科学院 Alfréd Rényi 数学研究所">Alfréd Rényi Institute of Mathematics</h4>
+          <p data-zh="博士后，合作导师为 Gyula O. H. Katona 院士">Postdoctoral researcher with Gyula O. H. Katona</p></div>
+          <div class="item"><time data-zh="2023 年 12 月至 2026 年 6 月">Dec 2023 – Jun 2026</time>
+          <h4 data-zh="西北工业大学">Northwestern Polytechnical University</h4>
+          <p data-zh="数学与统计学院，博士后，合作导师为张胜贵教授">Postdoctoral researcher with Shenggui Zhang</p></div>
+        </div>
+        <div>
+          <h3 data-zh="教育经历">Education</h3>
+          <div class="item"><time data-zh="2019 年 9 月至 2023 年 9 月">Sep 2019 – Sep 2023</time>
+          <h4 data-zh="西安交通大学">Xi’an Jiaotong University</h4><p data-zh="计算数学，理学博士，导师为鲁红亮教授">PhD in Computational Mathematics, advised by Hongliang Lu</p></div>
+          <div class="item"><time data-zh="2014 年 9 月至 2017 年 6 月">Sep 2014 – Jun 2017</time>
+          <h4 data-zh="新疆大学">Xinjiang University</h4><p data-zh="应用数学，理学硕士，导师为吴宝音都仍教授">MSc in Applied Mathematics, advised by Baoyindureng Wu</p></div>
+          <div class="item"><time data-zh="2010 年 9 月至 2014 年 7 月">Sep 2010 – Jul 2014</time>
+          <h4 data-zh="西安财经大学">Xi’an University of Finance and Economics</h4><p data-zh="数学与应用数学，理学学士">BSc in Mathematics and Applied Mathematics</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
   <section id="publications" class="wrap">
     <div class="pubHead">
       <h2 data-zh="论文成果">Publications</h2>
@@ -556,6 +675,33 @@ html[lang=zh-CN] .eventPrimary .meetingName{font:600 1.14rem/1.55 var(--serif);l
     <noscript><style>.tools,.searchbar,#lang,#variants,#copyMail,#menu{display:none!important}</style><ol><li><a href="https://arxiv.org/abs/2612.10302">Stability and exact bounds in sum-intersection Erdős–Ko–Rado problems</a> · Gyula O. H. Katona, Yakov Shubin, Zixuan Yang<sup class="corresponding">*</sup> (2026)</li><li><a href="https://arxiv.org/abs/2612.03436">On the structure and size of extremal graphs with a given number of perfect matchings</a> · Fuliang Lu, Zixuan Yang<sup class="corresponding">*</sup> (2026)</li><li><a href="https://arxiv.org/abs/2611.00950">The size and structure of graphs with a unique k-factor</a> · Zixuan Yang<sup class="corresponding">*</sup> (2026)</li><li><a href="https://arxiv.org/abs/2607.01680">On the generalized Turán number of the complete bipartite graph K_{3,b+1}</a> · Jing Wang, Zixuan Yang<sup class="corresponding">*</sup>, Junpeng Zhou (2026)</li><li><a href="https://arxiv.org/abs/2602.22782">Most probably triangle-free graphs</a> · Yuhang Bai, Gyula O. H. Katona, Zixuan Yang<sup class="corresponding">*</sup> (2026)</li><li><a href="https://arxiv.org/abs/2511.04374">Rainbow matchings in edge-colored graphs</a> · Hongliang Lu, Zixuan Yang<sup class="corresponding">*</sup>, Feihong Yuan (2025)</li><li><a href="https://doi.org/10.1016/j.disc.2026.115540">On Turán-type problems for Berge matchings</a> · Xiamiao Zhao, Zixuan Yang<sup class="corresponding">*</sup>, Yichen Wang, Yuhang Bai, Junpeng Zhou (2027)</li><li><a href="https://doi.org/10.1016/j.disc.2026.115403">The Turán number of Berge matchings</a> · Yichen Wang, Zixuan Yang, Xiamiao Zhao, Yuhang Bai, Junpeng Zhou<sup class="corresponding">*</sup> (2027)</li><li><a href="https://doi.org/10.1007/s40305-026-00736-x">A note on rainbow matchings in edge-colored bipartite graphs</a> · Zi-Xuan Yang, Yu-Hang Bai<sup class="corresponding">*</sup> (2026)</li><li><a href="https://doi.org/10.1016/j.disc.2026.115323">On saturation problems for matchings with regularity constraints</a> · Gang Yang, Zixuan Yang<sup class="corresponding">*</sup>, Shenggui Zhang (2026)</li><li><a href="https://doi.org/10.1016/j.dam.2026.02.054">Regular graphs with equal weakly connected domination number and matching number</a> · Zixuan Yang, Hongliang Lu, Baoyindureng Wu<sup class="corresponding">*</sup>, Shenggui Zhang (2026)</li><li><a href="https://doi.org/10.1016/j.disc.2026.115019">Maximum size of connected graphs with bounded maximum degree and matching number</a> · Zixuan Yang<sup class="corresponding">*</sup>, Hongliang Lu, Shenggui Zhang (2026)</li><li><a href="https://doi.org/10.1007/s00373-023-02690-4">On critical difference, independence number and matching number of graphs</a> · Hongliang Lu, Zixuan Yang<sup class="corresponding">*</sup> (2023)</li><li><a href="https://doi.org/10.1007/s40840-022-01281-5">Sufficient conditions for a graph to have all [a, b]-factors and (a, b)-parity factors</a> · Zixuan Yang, Xuechun Zhang, Hongliang Lu, Yuqing Lin<sup class="corresponding">*</sup> (2022)</li><li><a href="https://doi.org/10.1016/j.dam.2022.04.014">Critical independent sets of König–Egerváry graphs</a> · Zixuan Yang, Hongliang Lu<sup class="corresponding">*</sup>, Qinglin Yu (2022)</li><li><a href="https://doi.org/10.1016/j.dam.2021.12.023">Regular graphs with equal matching number and independence number</a> · Zixuan Yang, Hongliang Lu<sup class="corresponding">*</sup> (2022)</li><li><a href="https://doi.org/10.1007/s00373-021-02293-x">A characterization for graphs having strong parity factors</a> · Hongliang Lu<sup class="corresponding">*</sup>, Zixuan Yang, Xuechun Zhang (2021)</li><li><a href="https://doi.org/10.1016/j.amc.2017.10.047">Strong edge chromatic index of the generalized Petersen graphs</a> · Zixuan Yang, Baoyindureng Wu<sup class="corresponding">*</sup> (2018)</li></ol></noscript>
     <div id="nothing" hidden><p data-zh="未找到符合条件的论文。">No papers match this search.</p><button id="clear" data-zh="重置筛选条件">Clear filters</button></div>
     <div class="moreWrap"><button id="more" hidden></button></div>
+  </section>
+  <section id="projects" class="academicBand" aria-labelledby="projectsTitle">
+    <div class="wrap">
+      <h2 id="projectsTitle" data-zh="科研项目与资助">Research projects &amp; funding</h2>
+      <div class="grantList">
+      <article class="grantEntry" id="grant-12401464">
+        <div class="grantRole"><strong data-zh="主持">Principal investigator</strong><div><time datetime="2025-01" data-zh="2025.01">Jan 2025</time> – <time datetime="2027-12" data-zh="2027.12">Dec 2027</time></div></div>
+        <div class="grantInfo"><h3><span data-zh="图的匹配与">Extremal problems on matchings and</span> <i>k</i>-<span data-zh="因子中的若干极值问题研究">factors in graphs</span></h3><p><span data-zh="国家自然科学基金委员会">National Natural Science Foundation of China</span><span class="grantDot" aria-hidden="true"> · </span><span data-zh="青年科学基金项目（C 类）">Young Scientists Fund (Category C)</span></p></div>
+        <div class="grantCode"><span data-zh="项目编号">Grant no.</span><span>12401464</span></div>
+      </article>
+      <article class="grantEntry" id="grant-12471334">
+        <div class="grantRole"><strong data-zh="参与">Participant</strong><div><time datetime="2025-01" data-zh="2025.01">Jan 2025</time> – <time datetime="2028-12" data-zh="2028.12">Dec 2028</time></div></div>
+        <div class="grantInfo"><h3 data-zh="边着色图中的正常着色树和彩虹树">Properly colored trees and rainbow trees in edge-colored graphs</h3><p><span data-zh="国家自然科学基金委员会">National Natural Science Foundation of China</span><span class="grantDot" aria-hidden="true"> · </span><span data-zh="面上项目">General Program</span></p></div>
+        <div class="grantCode"><span data-zh="项目编号">Grant no.</span><span>12471334</span></div>
+      </article>
+      <article class="grantEntry" id="grant-2023YFA1010203">
+        <div class="grantRole"><strong data-zh="参与">Participant</strong><div><time datetime="2023-12" data-zh="2023.12">Dec 2023</time> – <time datetime="2028-12" data-zh="2028.12">Dec 2028</time></div></div>
+        <div class="grantInfo"><h3 data-zh="图与超图的极值结构与稳定性">Extremal structure and stability of graphs and hypergraphs</h3><p><span data-zh="科学技术部">Ministry of Science and Technology of China</span><span class="grantDot" aria-hidden="true"> · </span><span data-zh="国家重点研发计划">National Key R&amp;D Program of China</span></p></div>
+        <div class="grantCode"><span data-zh="项目编号">Grant no.</span><span>2023YFA1010203</span></div>
+      </article>
+      <article class="grantEntry" id="grant-202406290243">
+        <div class="grantRole"><strong data-zh="博士后专项资助">Postdoctoral fellowship</strong><div><time datetime="2025-04" data-zh="2025.04">Apr 2025</time> – <time datetime="2026-03" data-zh="2026.03">Mar 2026</time></div></div>
+        <div class="grantInfo"><h3 data-zh="智能算法与数字经济创新型人才国际合作培养项目">International Training Program in Intelligent Algorithms and the Digital Economy</h3><p><span data-zh="国家留学基金管理委员会">China Scholarship Council</span><span class="grantDot" aria-hidden="true"> · </span><span data-zh="匈牙利博士后研究">Postdoctoral research in Hungary</span></p></div>
+        <div class="grantCode"><span data-zh="资助编号">Award no.</span><span>202406290243</span></div>
+      </article>
+      </div>
+    </div>
   </section>
   <section id="talks" class="wrap" aria-labelledby="talkTitle">
     <h2 id="talkTitle" data-zh="报告与会议">Talks &amp; conferences</h2>
@@ -644,35 +790,38 @@ html[lang=zh-CN] .eventPrimary .meetingName{font:600 1.14rem/1.55 var(--serif);l
       </div>
     </div>
   </section>
-  <section id="background">
-    <div class="wrap background">
-      <h2 data-zh="学术经历">Academic background</h2>
-      <div class="history">
-        <div>
-          <h3 data-zh="工作经历">Appointments</h3>
-          <div class="item"><time data-zh="2026 年 6 月至今">Jun 2026 – Present</time>
-          <h4 data-zh="西北大学">Northwest University</h4><p data-zh="数学学院，讲师">Lecturer, School of Mathematics</p></div>
-          <div class="item"><time data-zh="2025 年 4 月至 2026 年 3 月">Apr 2025 – Mar 2026</time>
-          <h4 data-zh="匈牙利科学院 Alfréd Rényi 数学研究所">Alfréd Rényi Institute of Mathematics</h4>
-          <p data-zh="博士后，合作导师为 Gyula O. H. Katona 院士">Postdoctoral researcher with Gyula O. H. Katona</p></div>
-          <div class="item"><time data-zh="2023 年 12 月至 2026 年 6 月">Dec 2023 – Jun 2026</time>
-          <h4 data-zh="西北工业大学">Northwestern Polytechnical University</h4>
-          <p data-zh="数学与统计学院，博士后，合作导师为张胜贵教授">Postdoctoral researcher with Shenggui Zhang</p></div>
-        </div>
-        <div>
-          <h3 data-zh="教育经历">Education</h3>
-          <div class="item"><time data-zh="2019 年 9 月至 2023 年 9 月">Sep 2019 – Sep 2023</time>
-          <h4 data-zh="西安交通大学">Xi’an Jiaotong University</h4><p data-zh="计算数学，理学博士，导师为鲁红亮教授">PhD in Computational Mathematics, advised by Hongliang Lu</p></div>
-          <div class="item"><time data-zh="2014 年 9 月至 2017 年 6 月">Sep 2014 – Jun 2017</time>
-          <h4 data-zh="新疆大学">Xinjiang University</h4><p data-zh="应用数学，理学硕士，导师为吴宝音都仍教授">MSc in Applied Mathematics, advised by Baoyindureng Wu</p></div>
-          <div class="item"><time data-zh="2010 年 9 月至 2014 年 7 月">Sep 2010 – Jul 2014</time>
-          <h4 data-zh="西安财经大学">Xi’an University of Finance and Economics</h4><p data-zh="数学与应用数学，理学学士">BSc in Mathematics and Applied Mathematics</p></div>
-        </div>
-      </div>
-      <div class="funds">
-        <h3 data-zh="科研资助">Research support</h3>
-        <p data-zh="我主持国家自然科学基金青年科学基金项目“图的匹配与 k-因子中的若干极值问题研究”（12401464）。在匈牙利从事博士后研究期间，我获得了国家留学基金委的资助（202406290243）。">I am the principal investigator of an NSFC Young Scientists Fund project on extremal problems for matchings and k-factors in graphs (12401464). The China Scholarship Council supported my postdoctoral research in Hungary (202406290243).</p>
-      </div>
+  <section id="teaching" class="academicBand" aria-labelledby="teachingTitle">
+    <div class="wrap">
+      <h2 id="teachingTitle" data-zh="授课信息">Teaching</h2>
+      <table class="courseList" role="table" aria-labelledby="teachingTitle">
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" data-zh="学年与学期">Term</th><th role="columnheader" scope="col" data-zh="课程名称">Course</th><th role="columnheader" scope="col" data-zh="授课对象">Students</th><th role="columnheader" scope="col" data-zh="授课学校">University</th></tr></thead>
+        <tbody role="rowgroup">
+        <tr role="row" data-year="2026-2027" data-term="spring">
+          <td role="cell" class="semester"><span data-zh="2026–2027 学年春季学期">Spring 2027</span></td>
+          <th role="rowheader" scope="row"><span data-zh="微积分">Calculus</span></th>
+          <td role="cell" class="cohort"><span data-zh="工科班">Engineering</span></td>
+          <td role="cell" class="schoolName"><span data-zh="西北大学">Northwest University</span></td>
+        </tr>
+        <tr role="row" data-year="2026-2027" data-term="fall">
+          <td role="cell" class="semester"><span data-zh="2026–2027 学年秋季学期">Fall 2026</span></td>
+          <th role="rowheader" scope="row"><span data-zh="工科线性代数">Linear Algebra for Engineering</span></th>
+          <td role="cell" class="cohort"><span data-zh="网络安全基地班">Cybersecurity Base Program</span></td>
+          <td role="cell" class="schoolName"><span data-zh="西北大学">Northwest University</span></td>
+        </tr>
+        <tr role="row" data-year="2026-2027" data-term="fall">
+          <td role="cell" class="semester"><span data-zh="2026–2027 学年秋季学期">Fall 2026</span></td>
+          <th role="rowheader" scope="row"><span data-zh="数学文化">Mathematics and Culture</span></th>
+          <td role="cell" class="cohort"><span data-zh="文科班">Liberal Arts</span></td>
+          <td role="cell" class="schoolName"><span data-zh="西北大学">Northwest University</span></td>
+        </tr>
+        <tr role="row" data-year="2024-2025" data-term="fall">
+          <td role="cell" class="semester"><span data-zh="2024–2025 学年秋季学期">Fall 2024</span></td>
+          <th role="rowheader" scope="row"><span data-zh="微积分学">Calculus</span></th>
+          <td role="cell" class="cohort"><span data-zh="文科班">Liberal Arts</span></td>
+          <td role="cell" class="schoolName"><span data-zh="西北工业大学">Northwestern Polytechnical University</span></td>
+        </tr>
+        </tbody>
+      </table>
     </div>
   </section>
   <section id="contact" class="wrap contact">
@@ -850,10 +999,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#links').classLi
 function active(){
   const nav=$$('#links a');
   let which=nav.filter(a=>$(a.hash).getBoundingClientRect().top<window.innerHeight*.29).pop()||nav[0];
-  if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)which=nav.at(-1);
+  if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4){
+    const courses=$('#teaching');
+    which=location.hash==='#teaching' && courses.getBoundingClientRect().top>=-2
+      ? nav.find(a=>a.hash==='#teaching') : nav.at(-1);
+  }
   nav.forEach(a=>{if(a===which)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
 }
-window.addEventListener('scroll',active,{passive:true});window.addEventListener('resize',active);
+window.addEventListener('hashchange',active);window.addEventListener('scroll',active,{passive:true});window.addEventListener('resize',active);
 // Native links still work with scripts disabled. With scripts, keep the selected group when switching language.
 function setupTalks(){
   const section=$('#talks'), strip=$('#talkTabs');
@@ -895,8 +1048,40 @@ function setupTalks(){
 }
 setupTalks();
 
+// The publication list and typefaces above these links can change height during page load.
+function academicTarget(){
+  return ['#research','#background','#publications','#projects','#teaching','#contact'].includes(location.hash)
+    ? $(location.hash) : null;
+}
+function alignAcademic(target) {
+  if(!target || target!==academicTarget())return;
+  const headerHeight=$('#bar').getBoundingClientRect().height;
+  window.scrollTo({top:Math.round(window.scrollY+target.getBoundingClientRect().top-headerHeight),behavior:'instant'});
+  active();
+}
+window.addEventListener('load',async()=>{
+  const target=academicTarget();
+  if(!target)return;
+  if(document.fonts)await document.fonts.ready;
+  requestAnimationFrame(()=>alignAcademic(target));
+},{once:true});
+$('#links').addEventListener('click',event=>{
+  const link=event.target.closest('a');
+  if(!link||!$('#links').classList.contains('open'))return;
+  if(!['#projects','#teaching','#background','#publications','#research','#contact'].includes(link.hash))return;
+  const target=$(link.hash);
+  requestAnimationFrame(()=>alignAcademic(target));
+});
+
 function language(chinese){
-  const talkStart=$('#talks').getBoundingClientRect(),holdTalk=talkStart.top<window.innerHeight*.3&&talkStart.bottom>130;
+  const topAnchor=$$('main > section').find(el=>{
+    const box=el.getBoundingClientRect();
+    return box.top<=Math.max(115,window.innerHeight*.29)&&box.bottom>Math.max(115,window.innerHeight*.29);
+  });
+  const offset=topAnchor?.getBoundingClientRect().top;
+  const focus=academicTarget(),focusTop=focus?.getBoundingClientRect().top;
+  const keepHeading=focusTop>=-2&&focusTop<window.innerHeight*.63&&window.scrollY>0;
+  const atBottom=window.scrollY>0&&window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-4;
   zh=chinese;document.documentElement.lang=zh?'zh-CN':'en';
   document.title=t('Zixuan Yang · 杨子轩 | Northwest University','杨子轩 · Zixuan Yang | 西北大学数学学院');
   labels.forEach(([n,en])=>n.textContent=t(en,n.dataset.zh));
@@ -908,7 +1093,9 @@ function language(chinese){
   $('#closeInsight').setAttribute('aria-label',t('Close','关闭'));
   $('#export').title=t('Download BibTeX for all matching papers','下载符合当前筛选条件的全部文献');
   render();
-  if(holdTalk)window.scrollBy({top:$('#talks').getBoundingClientRect().top-talkStart.top,behavior:'instant'});
+  if(keepHeading)alignAcademic(focus);
+  else if(atBottom)window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'});
+  else if(topAnchor)window.scrollBy({top:topAnchor.getBoundingClientRect().top-offset,behavior:'instant'});
   active();
 }
 $('#lang').onclick=()=>{language(!zh);try{localStorage.setItem('zy-lang',zh?'zh':'en')}catch(e){}};
